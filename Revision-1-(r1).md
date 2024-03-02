@@ -1,4 +1,4 @@
-# revision 1 (r1)
+# Goals
 - Put together the base application
   - Install things
     - Sass

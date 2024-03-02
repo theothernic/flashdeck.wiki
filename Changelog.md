@@ -1,1 +1,1 @@
-- [Revision 1](wiki/Revision 1) 03/2024.
+- [[Revision 1|Revision-1]] 03/2024.

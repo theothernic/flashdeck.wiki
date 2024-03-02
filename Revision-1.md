@@ -4,7 +4,10 @@
   - Install things
     - Sass
     - React
+    - React-Router
   - Code the single page app blade view
-    - Scaffold React components
+    - Create new blade (spa.blade.php)
+    - Create stylesheet.
+    - Scaffold React components and stylesheets.
       - Titlebar
       - Card
